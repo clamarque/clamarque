@@ -165,7 +165,7 @@ def para(svg, x, y, ws, size, maxw, lh):
 def hero():
     H = 340
     DUR = 9  # seconds per lap
-    s = Svg(W, H, "Charles Lamarque — forward deployed engineer à Lille. Un Pac-Man mange des points en bas.")
+    s = Svg(W, H, "Charles Lamarque — développeur, un peu caméléon, à Lille. Un Pac-Man mange des points en bas.")
     panel(s, 0, 0, W, H)
 
     # prompt line with blinking cursor
@@ -184,7 +184,7 @@ def hero():
     # headline
     ty = y + 82
     s.runs(PAD - 3, ty, [("Salut, moi c'est Charles —", "serif", ESPRESSO)], 54, ls_em=-0.025)
-    s.runs(PAD - 3, ty + 58, [("forward deployed ", "serif", ESPRESSO), ("engineer", "serif-i", CARAMEL),
+    s.runs(PAD - 3, ty + 58, [("développeur, ", "serif", ESPRESSO), ("un peu caméléon", "serif-i", CARAMEL),
                               (".", "serif", ESPRESSO)], 54, ls_em=-0.025)
     s.text(PAD, ty + 104, "10+ ans en ESN · Lille · TypeScript addict · carbure au cappuccino",
            "mono", 13, MUTED, ls=0.3)

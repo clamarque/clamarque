@@ -1,8 +1,10 @@
-<img src="assets/hero.svg" width="100%" alt="Salut, moi c'est Charles — forward deployed engineer à Lille." />
+<img src="assets/hero.svg" width="100%" alt="Salut, moi c'est Charles — développeur, un peu caméléon." />
 
-Développeur devenu **forward deployed engineer** (FDE) : un ingénieur qui s'installe dans l'équipe du client, part de ses vrais problèmes, puis construit la solution avec elle jusqu'à la mise en service.
+Tech lead, avec une approche **forward deployed** (FDE) : j'apprends votre métier, je travaille avec vos équipes, et l'IA vient après.
 
-Basé à Lille, **plus de dix ans en ESN** pour le retail, l'immobilier, l'énergie et le transport. Aujourd'hui tech lead sur une plateforme métier aux nombreux utilisateurs en France : analyse de causes racines, correctifs en production, monitoring.
+Avec le même grain, un barista sert un espresso ou un cappuccino, selon qui commande. Je fais pareil : du rail au bricolage, de l'e-commerce à l'énergie, puis à l'immobilier, j'apprends le métier avant de coder.
+
+Basé à Lille, **plus de dix ans en ESN**. Aujourd'hui sur une plateforme métier aux nombreux utilisateurs en France : analyse de causes racines, correctifs en production, monitoring.
 
 Ouvert aux échanges pour des **missions ponctuelles** : build produit (MVP), renfort d'équipe ou audit.
 
