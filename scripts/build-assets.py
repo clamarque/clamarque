@@ -302,7 +302,7 @@ PROJECTS = [  # (file, name, tags, description, link?)
     ("badminton", "Badminton Manager", "Next.js · PWA",
      "Organisation de sessions, joueurs et matchs pour les clubs.", True),
     ("hubmovies", "Hubmovies", "Nuxt · Firebase · PWA",
-     "Suivi de films et séries, mobile-first.", True),
+     "Quoi regarder en famille, selon l'âge des enfants et le temps qu'on a.", True),
     ("contelune", "Contelune", "Next.js · Ollama · FLUX",
      "Histoires du soir illustrées par l'IA, testées en famille.", False),
     ("crema", "Crema", "React · Vite · Supabase",
