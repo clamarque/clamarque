@@ -9,7 +9,7 @@ Ouvert aux échanges pour des **missions ponctuelles** : build produit (MVP), re
 <img src="assets/h-projets.svg" width="100%" alt="01 — Projets — Ce que j'ai construit" />
 
 <p>
-<a href="https://badminton-manager.clamarque-dev.workers.dev/"><img src="assets/p-badminton.svg" width="100%" alt="Badminton Manager — Next.js, PWA" /></a>
+<a href="https://badminton-manager.vercel.app/"><img src="assets/p-badminton.svg" width="100%" alt="Badminton Manager — Next.js, PWA" /></a>
 <a href="https://www.hubmovies.app/"><img src="assets/p-hubmovies.svg" width="100%" alt="Hubmovies — Nuxt, Firebase, PWA" /></a>
 <a href="https://clamarque.github.io/#section-portfolio"><img src="assets/p-contelune.svg" width="100%" alt="Contelune — Next.js, Ollama, FLUX" /></a>
 <a href="https://clamarque.github.io/#section-portfolio"><img src="assets/p-crema.svg" width="100%" alt="Crema — React, Vite, Supabase" /></a>
