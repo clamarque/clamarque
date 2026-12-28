@@ -1,8 +1,10 @@
-<img src="assets/hero.svg" width="100%" alt="Salut, moi c'est Charles — dev full-stack JavaScript à Lille." />
+<img src="assets/hero.svg" width="100%" alt="Salut, moi c'est Charles — forward deployed engineer à Lille." />
 
-Développeur full-stack JavaScript basé à Lille, **plus de dix ans en ESN** pour le retail, l'immobilier, l'énergie et le transport. Aujourd'hui tech lead sur une plateforme métier de 7 000 utilisateurs : analyse de causes racines, correctifs en production, monitoring.
+Développeur devenu **forward deployed engineer** (FDE) : un ingénieur qui s'installe dans l'équipe du client, part de ses vrais problèmes, puis construit la solution avec elle jusqu'à la mise en service.
 
-Disponible en **freelance** pour du build produit (MVP), du renfort d'équipe ou de l'audit.
+Basé à Lille, **plus de dix ans en ESN** pour le retail, l'immobilier, l'énergie et le transport. Aujourd'hui tech lead sur une plateforme métier aux nombreux utilisateurs en France : analyse de causes racines, correctifs en production, monitoring.
+
+Ouvert aux échanges pour des **missions ponctuelles** : build produit (MVP), renfort d'équipe ou audit.
 
 <img src="assets/h-projets.svg" width="100%" alt="01 — Projets — Ce que j'ai construit" />
 

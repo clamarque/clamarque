@@ -165,7 +165,7 @@ def para(svg, x, y, ws, size, maxw, lh):
 def hero():
     H = 340
     DUR = 9  # seconds per lap
-    s = Svg(W, H, "Charles Lamarque — dev full-stack JavaScript à Lille. Un Pac-Man mange des points en bas.")
+    s = Svg(W, H, "Charles Lamarque — forward deployed engineer à Lille. Un Pac-Man mange des points en bas.")
     panel(s, 0, 0, W, H)
 
     # prompt line with blinking cursor
@@ -177,14 +177,14 @@ def hero():
     s.add(f'<rect class="cur" x="{x+4:.1f}" y="{y-13}" width="8" height="16" fill="{CARAMEL}"/>')
     s.add('<style>.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>')
     # availability, right
-    lbl = "dispo en freelance"
+    lbl = "ouvert aux missions ponctuelles"
     lw = s.text(W - PAD, y, lbl, "mono", 12, TEXT2, ls=1.44, anchor="end", upper=True)
     s.add(f'<circle cx="{W-PAD-lw-12:.1f}" cy="{y-4}" r="3.5" fill="{AVAILABLE}"/>')
 
     # headline
     ty = y + 82
     s.runs(PAD - 3, ty, [("Salut, moi c'est Charles —", "serif", ESPRESSO)], 54, ls_em=-0.025)
-    s.runs(PAD - 3, ty + 58, [("dev full-stack ", "serif", ESPRESSO), ("JavaScript", "serif-i", CARAMEL),
+    s.runs(PAD - 3, ty + 58, [("forward deployed ", "serif", ESPRESSO), ("engineer", "serif-i", CARAMEL),
                               (".", "serif", ESPRESSO)], 54, ls_em=-0.025)
     s.text(PAD, ty + 104, "10+ ans en ESN · Lille · TypeScript addict · carbure au cappuccino",
            "mono", 13, MUTED, ls=0.3)
