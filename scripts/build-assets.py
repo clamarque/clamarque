@@ -304,7 +304,7 @@ PROJECTS = [  # (file, name, tags, description, link?)
     ("hubmovies", "Hubmovies", "Nuxt · Firebase · PWA",
      "Suivi de films et séries, mobile-first.", True),
     ("contelune", "Contelune", "Next.js · Ollama · FLUX",
-     "Histoires du soir illustrées, générées par une IA 100 % locale.", False),
+     "Histoires du soir illustrées par l'IA, testées en famille.", False),
     ("crema", "Crema", "React · Vite · Supabase",
      "Suivi de budget et de patrimoine : import des relevés, crédits, bilan mensuel.", False),
     ("angular-movies", "angular-movies", "Angular · TypeScript · 60 étoiles",

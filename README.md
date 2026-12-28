@@ -24,7 +24,7 @@ Ouvert aux échanges pour des **missions ponctuelles** : build produit (MVP), re
 - **Agents** — Claude Code et Cursor, subagents et workflows multi-agents : investigation, plan, implémentation, revue.
 - **MCP** — agents connectés aux outils de l'équipe : GitLab, Jira, Datadog, MongoDB, Slack, Playwright.
 - **Skills** — procédures d'équipe codifiées : du ticket à la merge request, revue de code locale, suivi de la santé prod.
-- **IA locale** — Ollama et FLUX en local, sans dépendance cloud.
+- **IA locale** — Ollama et FLUX en local d'abord, cloud en option.
 
 L'IA accélère l'exécution ; les choix d'architecture et la relecture restent humains.
 
